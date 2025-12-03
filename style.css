@@ -9,14 +9,16 @@ body {
     height: 100%;
     width: 100%;
     background-color: black;
+    color: white;
 }
 
 .container {
     font-family: Arial, Helvetica, sans-serif;
     color: white;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
+    /* justify-content: space-between; */
     position: relative;
 
 }
@@ -72,9 +74,6 @@ header {
     font-size: 15px;
 }
 
-/*-------------------------------------------------------------- */
-
-/* hero-section */
 .hero {
     position: relative;
     width: 100%;
@@ -165,10 +164,8 @@ header {
     box-shadow: 0 0 15px 15px rgb(255, 255, 255, 0.646);
 }
 
-/* ------------------------------------------------------------------------------ */
-
-/* about-section */
-
+/* -------------------------------------------------------------- */
+/* about5-section */
 .about-section {
     width: 100%;
     height: 100%;
@@ -189,6 +186,12 @@ header {
     border-radius: 50px;
 }
 
+.stone-img {
+    position: absolute;
+    margin-top: 22%;
+    width: 500px;
+}
+
 .image-box img {
     width: 100%;
     height: 100%;
@@ -207,21 +210,18 @@ header {
     text-align: center;
     margin: 25px 0;
     text-transform: uppercase;
-    background: linear-gradient(to right, #4acfee, #53f869, #02d79a, #6070fd, #2a46ff, #4acfee);
+    background: linear-gradient(to right, #4acfee, #53f8c9, #02d79a, #6070fd, #2a46ff, #4acfee);
     background-clip: text;
     background-size: 200%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     animation: animate-gradient 2.5s linear infinite;
-
 }
 
 @keyframes animate-gradient {
     to {
         background-position: 200%;
     }
-
-
 }
 
 .about-section h4 {
@@ -231,36 +231,31 @@ header {
 
 .about-section h5 {
     margin-top: 5px;
-    color: gray;
+    color: grey;
     max-width: 425px;
     text-align: center;
     line-height: 25px;
 }
 
-/* info-section */
-
 .info-section {
     display: flex;
     flex-direction: column;
     position: relative;
-    margin-top: 100px;
     width: 80%;
-
-
+    margin-top: 100px;
+    /* margin-left: 10%; */
+    /*Done By me*/
 }
 
 .info-section h3 {
-    /* font-size: ; */
     margin-bottom: 0;
-    color: white;
 }
 
 .info-section p {
     margin-top: 5px;
-    line-height: 25px;
-    color: gray;
+    color: grey;
     max-width: 400px;
-
+    line-height: 25px;
 }
 
 .info-cards {
@@ -273,11 +268,10 @@ header {
 
 .card {
     position: relative;
-    height: 40vh;
     width: auto;
+    height: 40vh;
     overflow: hidden;
-    /* margin: ; */
-    border: 1px solid gray;
+    border: 1px solid grey;
     transition: 0.3s;
 }
 
@@ -289,12 +283,13 @@ header {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-size: 60px;
     z-index: 1;
-    background: linear-gradient(to right, #4acfee, #53f869, #02d79a, #6070fd, #2a46ff, #4acfee);
+    background: linear-gradient(to right, #4acfee, #53f8c9, #02d79a, #6070fd, #2a46ff, #4acfee);
     background-clip: text;
     background-size: 200%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     animation: animate-gradient 2.5s linear infinite;
+    max-width: 250px;
 }
 
 .card p {
@@ -346,11 +341,9 @@ header {
 
 .contact-section {
     position: relative;
-
     width: 100%;
     margin-top: 100px;
     display: flex;
-    /* top: 10%; */
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -367,10 +360,10 @@ header {
 
 .contact-section .img2 {
     position: absolute;
-    top: 10%;
     left: 50px;
+    top: 10px;
     height: 200px;
-    clip-path: polygon(50% 0%, 80% 10%, 100% 35%, 100% 70%, 80% 90%, 50% 100%, 20% 90%, 0% 70%, 0% 35%, 20% 210%);
+    clip-path: polygon(50% 0%, 80% 10%, 100% 35%, 100% 70%, 80% 90%, 50% 100%, 20% 90%, 0% 70%, 0% 35%, 20% 10%);
 }
 
 .contact-section .img3 {
@@ -388,14 +381,14 @@ header {
     max-width: 550px;
     text-align: center;
     margin-bottom: 1rem;
+    /*Done by me*/
     text-transform: uppercase;
-    background: linear-gradient(to right, #4acfee, #53f869, #02d79a, #6070fd, #2a46ff, #4acfee);
+    background: linear-gradient(to right, #4acfee, #53f8c9, #02d79a, #6070fd, #2a46ff, #4acfee);
     background-clip: text;
     background-size: 200%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     animation: animate-gradient 2.5s linear infinite;
-
 }
 
 .contact-section button {
@@ -406,40 +399,101 @@ header {
     border-radius: 20px;
     box-shadow: 0 0 5px lightgray;
     cursor: pointer;
-
     transition: 0.3s;
 }
 
 .contact-section button:hover {
     box-shadow: 0 0 15px #4acfee;
-    opacity: 0.7s;
+    opacity: 0.7;
 }
-.footer{
+
+.footer {
     width: 100%;
-    display: flex
-    ;
+    display: flex;
     align-items: center;
+    justify-content: center;
     justify-content: space-between;
     background-color: rgb(211, 211, 211, 0.21);
     backdrop-filter: blur(10px);
     height: 100px;
-    margin-bottom: 100px;
+    /* margin-bottom: 100px; */
 }
-.footer p{
-    margin:  0 20px;
 
+.footer p {
+    margin: 0 20px;
 }
-.footer ul{
+
+.footer ul {
     display: flex;
     list-style: none;
     margin-right: 140px;
 }
-.footer a{
+
+.footer a {
     text-decoration: none;
     color: white;
     padding: 7px 7px;
     border-radius: 50px;
-    border:  1px solid rgb(0, 130, 211);
-    margin: 0 10px;
+    border: 1pz solid rgb(0, 130, 211);
     transition: 0.3s;
+    margin: 0 10px;
+}
+
+/* hero-section blur effect */
+.autoblur {
+    animation: autoBlurAnimation linear both;
+    animation-timeline: view();
+}
+
+@keyframes autoBlurAnimation {
+    0% {
+        filter: blur(40px);
+    }
+
+    40%,
+    60% {
+        filter: blur(0px);
+        transform: translateY(0px);
+        opacity: 1;
+    }
+
+    100% {
+        filter: blur(40px);
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+}
+
+/* about section image scaling */
+.autoTakeFull {
+    animation: autoTakeFullAnimation both;
+    animation-timeline: view(70% 65%);
+}
+
+@keyframes autoTakeFullAnimation {
+    to {
+        width: 100%;
+        height: 100vh;
+        border-radius: 0px;
+        margin-bottom: 100px;
+    }
+}
+
+/* info cards animation */
+
+.autoplay {
+    animation: autoPlayAnimation linear both;
+    animation-timeline: view(70% 5%);
+}
+
+@keyframes autoPlayAnimation {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
